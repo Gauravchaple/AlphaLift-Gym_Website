@@ -15,4 +15,7 @@ Features animations, smooth scrolling, and form validation using JavaScript.
 - CSS3
 - JavaScript (Vanilla JS)
 
+## Demo
+[**🔗 Live Demo**](https://gauravchaple.github.io/AlphaLift-Gym_Website/)
+
 
